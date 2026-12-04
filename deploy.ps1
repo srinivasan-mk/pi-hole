@@ -55,6 +55,7 @@ $scriptsDir = Join-Path $scriptDir "scripts"
 $customLists = Join-Path $configDir "custom-blocklists.list"
 $customBlacklist = Join-Path $configDir "custom-blacklist.list"
 $customAllowlists = Join-Path $configDir "custom-allowlists.list"
+$customWhitelist = Join-Path $configDir "custom-whitelist.list"
 $indiaWhitelist = Join-Path $configDir "india-whitelist.list"
 $indiaRegexBlacklist = Join-Path $configDir "india-regex-blacklist.list"
 $indiaRegexWhitelist = Join-Path $configDir "india-regex-whitelist.list"
@@ -76,6 +77,7 @@ Write-Host "[*] Uploading configuration and updater files to ${Hostname}:/tmp/ .
 scp $customLists "${User}@${Hostname}:/tmp/custom-blocklists.list"
 if (Test-Path $customBlacklist) { scp $customBlacklist "${User}@${Hostname}:/tmp/custom-blacklist.list" }
 if (Test-Path $customAllowlists) { scp $customAllowlists "${User}@${Hostname}:/tmp/custom-allowlists.list" }
+if (Test-Path $customWhitelist) { scp $customWhitelist "${User}@${Hostname}:/tmp/custom-whitelist.list" }
 if (Test-Path $indiaWhitelist) { scp $indiaWhitelist "${User}@${Hostname}:/tmp/india-whitelist.list" }
 if (Test-Path $indiaRegexBlacklist) { scp $indiaRegexBlacklist "${User}@${Hostname}:/tmp/india-regex-blacklist.list" }
 if (Test-Path $indiaRegexWhitelist) { scp $indiaRegexWhitelist "${User}@${Hostname}:/tmp/india-regex-whitelist.list" }
@@ -125,6 +127,7 @@ $commands += "sudo mkdir -p /etc/pihole /usr/local/share/pihole-cloud-updater /u
 $commands += "sudo cp /tmp/custom-blocklists.list /etc/pihole/custom-blocklists.list"
 $commands += "(test -f /tmp/custom-blacklist.list && sudo cp /tmp/custom-blacklist.list /etc/pihole/custom-blacklist.list && sudo chmod 644 /etc/pihole/custom-blacklist.list || true)"
 $commands += "(test -f /tmp/custom-allowlists.list && sudo cp /tmp/custom-allowlists.list /etc/pihole/custom-allowlists.list || true)"
+$commands += "(test -f /tmp/custom-whitelist.list && sudo cp /tmp/custom-whitelist.list /etc/pihole/custom-whitelist.list && sudo chmod 644 /etc/pihole/custom-whitelist.list || true)"
 $commands += "(test -f /tmp/india-whitelist.list && sudo cp /tmp/india-whitelist.list /etc/pihole/india-whitelist.list || true)"
 $commands += "(test -f /tmp/india-regex-blacklist.list && sudo cp /tmp/india-regex-blacklist.list /etc/pihole/india-regex-blacklist.list || true)"
 $commands += "(test -f /tmp/india-regex-whitelist.list && sudo cp /tmp/india-regex-whitelist.list /etc/pihole/india-regex-whitelist.list || true)"

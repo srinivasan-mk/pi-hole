@@ -71,7 +71,8 @@ http://urlhaus.abuse.ch/downloads/hostfile/"
 ; ------------------------------------------------------------------------------
 ; Handcrafted exact domains to whitelist (e.g. anti-breakage, India UPI/banking, shopping fix)
 WHITELIST_URL="https://raw.githubusercontent.com/anudeepND/whitelist/master/domains/whitelist.txt
-/etc/pihole/india-whitelist.list"
+/etc/pihole/india-whitelist.list
+/etc/pihole/custom-whitelist.list"
 
 ; Dedicated Google Sheets source for whitelisted domains
 ; GSHEET_WHITELISTS="https://docs.google.com/spreadsheets/d/SPREADSHEET_ID/edit#gid=123456 | Domain"

@@ -1,0 +1,63 @@
+# ==============================================================================
+# Custom Handcrafted Domain Whitelist (Allowlist) for Pi-hole
+# Managed via pihole-updatelists / pihole-cloud-updater
+# File location on Pi-hole: /etc/pihole/custom-whitelist.list
+# Extracted from user-added allowlists on Pi-hole (192.168.31.32)
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# Streaming & Media (Hotstar / BitGravity CDN)
+# ------------------------------------------------------------------------------
+bifrost-api.hotstar.com
+service.hotstar.com
+shifu.hotstarext.com
+cam.pc.cdn.bitgravity.com
+
+# ------------------------------------------------------------------------------
+# Microsoft 365, Teams, PowerApps & Azure Application Insights
+# ------------------------------------------------------------------------------
+cr.m365copilotapp.svc.cloud.microsoft
+teams.events.data.microsoft.com
+static.powerapps.com
+content.powerapps.com
+westus2-2.in.applicationinsights.azure.com
+
+# ------------------------------------------------------------------------------
+# Learning, Certification & Professional Platforms
+# ------------------------------------------------------------------------------
+www.pearsonvue.com
+static.licdn.com
+verify.skilljar.com
+session-collector.prod.skilljar.app
+cc.sj-cdn.net
+
+# ------------------------------------------------------------------------------
+# IoT / MQTT Brokers (HiveMQ & EMQX)
+# ------------------------------------------------------------------------------
+www.hivemq.com
+app.hivemq.com
+auth.hivemq.cloud
+api.console.hivemq.cloud
+bea.app.hivemq.com
+pulse.dcb321.euc1.aws.hivemq.cloud
+docs.hivemq.com
+assets.emqx.com
+
+# ------------------------------------------------------------------------------
+# Indian E-Commerce, Services, Temples & State Government
+# ------------------------------------------------------------------------------
+robu.in
+www.grtjewels.com
+www.mmtcpamp.com
+tirumala.org
+news.tirumala.org
+cmhelpline.tnega.org
+www.tnstc.in
+linkredirect.in
+
+# ------------------------------------------------------------------------------
+# Miscellaneous User-Allowed Domains
+# ------------------------------------------------------------------------------
+www.oolveris.com
+www.tamilsexzone.com
+cdn.tamilsexzone.com

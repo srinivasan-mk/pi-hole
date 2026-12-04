@@ -214,6 +214,8 @@ GDRIVE_SQLITE_QUERY_WHITELISTS="SELECT domain FROM whitelist WHERE active = 1"
 ├── config/
 │   ├── custom-blocklists.list              # Curated adlist index (HaGeZi, India, Smart TV, etc.)
 │   ├── custom-allowlists.list              # Curated allowlist index (HaGeZi URL shortener unblock)
+│   ├── custom-whitelist.list               # Custom exact domain whitelist (user-allowed domains)
+│   ├── custom-blacklist.list               # Custom exact domain blacklist
 │   ├── india-whitelist.list                # India-specific whitelist (UPI, Banking, Govt, E-commerce)
 │   ├── india-regex-blacklist.list          # India-specific regex blacklist (InMobi, Vserv, ad patterns)
 │   ├── india-regex-whitelist.list          # India-specific regex whitelist (.gov.in, .nic.in protection)

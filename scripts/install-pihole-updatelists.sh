@@ -109,6 +109,14 @@ if [ -f "${CONFIG_DIR}/custom-allowlists.list" ]; then
     sed -i 's/\r$//' /etc/pihole/custom-allowlists.list
 fi
 
+# Deploy custom-whitelist.list
+if [ -f "${CONFIG_DIR}/custom-whitelist.list" ]; then
+    echo "[*] Deploying /etc/pihole/custom-whitelist.list..."
+    cp "${CONFIG_DIR}/custom-whitelist.list" /etc/pihole/custom-whitelist.list
+    chmod 644 /etc/pihole/custom-whitelist.list
+    sed -i 's/\r$//' /etc/pihole/custom-whitelist.list
+fi
+
 # 2. Deploy India-specific whitelist
 if [ -f "${CONFIG_DIR}/india-whitelist.list" ]; then
     echo "[*] Deploying /etc/pihole/india-whitelist.list (UPI, Banking, Govt, E-commerce)..."
