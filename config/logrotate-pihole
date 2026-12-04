@@ -1,6 +1,7 @@
 /var/log/pihole/pihole.log {
     su root root
     daily
+    maxsize 25M
     create 640 pihole pihole
     rotate 1
     compress
